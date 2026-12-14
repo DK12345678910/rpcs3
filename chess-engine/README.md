@@ -19,10 +19,12 @@ played once with each colour.
 | Stockfish at 1500 Elo     | 10 s + 0.1 s/move |    40 |         40 |     0 |    0 |  100% |
 | Stockfish at 2000 Elo     | 10 s + 0.1 s/move |    40 |         40 |     0 |    0 |  100% |
 | Stockfish at 2500 Elo     | 10 s + 0.1 s/move |    40 |         31 |     6 |    3 |   85% |
+| Stockfish at 1500 Elo     | 60 s + 0.6 s/move |    12 |         12 |     0 |    0 |  100% |
 
 An 85% score means Ferrum is roughly 300 Elo stronger than the 2500
-setting at that speed. Every game against the 1500 setting ended in
-checkmate.
+setting at that speed. Every one of the 52 games against the 1500 setting
+ended with Ferrum delivering checkmate. The last row uses the slower time
+control that Stockfish's Elo setting is calibrated at.
 
 Two honest caveats:
 
